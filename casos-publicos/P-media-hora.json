@@ -1,0 +1,32 @@
+{
+  "caso": "P-media-hora",
+  "entrada": {
+    "tope_horas": 6,
+    "inscripciones": [
+      {
+        "comision": "BD1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 2,
+            "inicio": "18:00",
+            "fin": "21:30"
+          }
+        ]
+      }
+    ],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "aceptada"
+  }
+}

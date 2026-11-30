@@ -1,0 +1,55 @@
+{
+  "caso": "R9-varias-inscripciones-activas",
+  "entrada": {
+    "tope_horas": 6,
+    "inscripciones": [
+      {
+        "comision": "BD1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 2,
+            "inicio": "19:00",
+            "fin": "21:00"
+          }
+        ]
+      },
+      {
+        "comision": "MAT1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 3,
+            "inicio": "19:00",
+            "fin": "21:00"
+          }
+        ]
+      },
+      {
+        "comision": "FIS1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 4,
+            "inicio": "19:00",
+            "fin": "21:00"
+          }
+        ]
+      }
+    ],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "20:00"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "rechazada",
+    "motivo": "R9"
+  }
+}

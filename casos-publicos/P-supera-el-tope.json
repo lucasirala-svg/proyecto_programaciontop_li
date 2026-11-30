@@ -1,0 +1,33 @@
+{
+  "caso": "P-supera-el-tope",
+  "entrada": {
+    "tope_horas": 4,
+    "inscripciones": [
+      {
+        "comision": "BD1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 2,
+            "inicio": "19:00",
+            "fin": "22:00"
+          }
+        ]
+      }
+    ],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "rechazada",
+    "motivo": "R9"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "caso": "P-sin-inscripciones",
+  "entrada": {
+    "tope_horas": 20,
+    "inscripciones": [],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "21:00"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "aceptada"
+  }
+}
