@@ -1,0 +1,21 @@
+{
+  "caso": "R9-tope-cero",
+  "entrada": {
+    "tope_horas": 0,
+    "inscripciones": [],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "19:30"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "rechazada",
+    "motivo": "R9"
+  }
+}

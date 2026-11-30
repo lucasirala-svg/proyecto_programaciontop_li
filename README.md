@@ -1,2 +1,6 @@
-# proyecto_programaciontop_li
-Proyecto academico para la materia de Programacion de Topicos Avanzados 2026
+# tope
+
+Regla R9 (tope de horas semanales). Uso, desde esta carpeta:
+
+    uv run tope evaluar casos/<caso>.json
+

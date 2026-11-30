@@ -1,0 +1,38 @@
+{
+  "caso": "R9-inscripcion-varias-franjas-suman-todas",
+  "entrada": {
+    "tope_horas": 5,
+    "inscripciones": [
+      {
+        "comision": "BD1-A",
+        "estado": "activa",
+        "franjas": [
+          {
+            "dia": 2,
+            "inicio": "19:00",
+            "fin": "21:00"
+          },
+          {
+            "dia": 4,
+            "inicio": "19:00",
+            "fin": "21:00"
+          }
+        ]
+      }
+    ],
+    "pedida": {
+      "comision": "PRG1-A",
+      "franjas": [
+        {
+          "dia": 1,
+          "inicio": "19:00",
+          "fin": "20:30"
+        }
+      ]
+    }
+  },
+  "esperado": {
+    "resultado": "rechazada",
+    "motivo": "R9"
+  }
+}

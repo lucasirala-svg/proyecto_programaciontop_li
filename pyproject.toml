@@ -1,0 +1,15 @@
+[project]
+name = "tope"
+version = "0.1.0"
+description = "Regla R9 de Arandu: tope de horas semanales de clase"
+readme = "README.md"
+authors = [{ name = "lucasirala-svg" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tope = "tope.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
